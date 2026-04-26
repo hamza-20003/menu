@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Resto</title>
+    <style>
+        /* === BODY & BACKGROUND === */
+        body {
+            margin:0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: url("https://www.pinterest.com/pin/3588874697784941/") no-repeat center/cover;
+            background-size: cover;
+            color: white;
+        }
+        .overlay {
+            background: rgba(0,0,0,0.7);
+            min-height: 100vh;
+            padding: 30px;
+        }
+        h1 {
+            text-align:center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+        }
+
+        /* === MENU LAYOUT === */
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        /* === CATEGORY CARDS === */
+        .category-card {
+            background: rgba(255,255,255,0.1);
+            padding:20px;
+            border-radius:15px;
+            width: 250px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+        .category-card h2 {
+            border-bottom: 2px solid #ff6600;
+            padding-bottom:10px;
+            margin-bottom: 15px;
+        }
+
+        /* === ITEMS === */
+        .item {
+            display:flex;
+            justify-content: space-between;
+            align-items:center;
+            margin:10px 0;
+        }
+        button {
+            background:#ff6600;
+            border:none;
+            color:white;
+            padding:6px 12px;
+            border-radius:8px;
+            cursor:pointer;
+            font-weight:bold;
+            transition: 0.3s;
+        }
+        button:hover {
+            background:#ff8c1a;
+        }
+
+        /* === TICKET === */
+        .ticket {
+            background:white;
+            color:black;
+            width:350px;
+            margin: 40px auto;
+            padding:20px;
+            border-radius:15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+        }
+        .ticket h2 {
+            margin-bottom: 15px;
+        }
+        .ticket ul {
+            list-style: none;
+            padding-left:0;
+        }
+        body {
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8cmVzdGF1cmFudHxlbnwwfHx8fDE2OTExMzYyOTg&ixlib=rb-4.0.3&q=80&w=1080") no-repeat center/cover;
+    background-size: cover;
+    color: white;
+}
+    </style>
+</head>
+<body>
+<div class="overlay">
+    <h1>🍽️ Restaurant Hamza Menu</h1>
+    <div class="menu-container">
+
+        <!-- PIZZA -->
+        <div class="category-card">
+            <h2>🍕 Pizza</h2>
+            <div class="item">Margherita - 40dh <button type="button" onclick="addItem('Margherita',40)">+</button></div>
+            <div class="item">4 Fromages - 55dh <button type="button" onclick="addItem('4 Fromages',55)">+</button></div>
+            <div class="item">Poulet - 50dh <button type="button" onclick="addItem('Pizza Poulet',50)">+</button></div>
+            <div class="item">Viande Hachée - 60dh <button type="button" onclick="addItem('Pizza Viande',60)">+</button></div>
+        </div>
+
+        <!-- BURGER -->
+        <div class="category-card">
+            <h2>🍔 Burgers</h2>
+            <div class="item">Classic - 30dh <button type="button" onclick="addItem('Burger Classic',30)">+</button></div>
+            <div class="item">Cheese - 35dh <button type="button" onclick="addItem('Cheese Burger',35)">+</button></div>
+            <div class="item">Double - 45dh <button type="button" onclick="addItem('Double Burger',45)">+</button></div>
+        </div>
+
+        <!-- TACOS -->
+        <div class="category-card">
+            <h2>🌮 Tacos</h2>
+            <div class="item">Tacos Poulet - 25dh <button type="button" onclick="addItem('Tacos Poulet',25)">+</button></div>
+            <div class="item">Tacos Mixte - 30dh <button type="button" onclick="addItem('Tacos Mixte',30)">+</button></div>
+            <div class="item">Tacos Viande Hachée  - 35dh <button type="button" onclick="addItem('Tacos Viande',35)">+</button></div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="category-card">
+            <h2>🥤 Boissons</h2>
+            <div class="item">Coca - 10dh <button type="button" onclick="addItem('Coca',10)">+</button></div>
+            <div class="item">Fanta - 10dh <button type="button" onclick="addItem('Fanta',10)">+</button></div>
+            <div class="item">Jus Orange - 15dh <button type="button" onclick="addItem('Jus Orange',15)">+</button></div>
+            <div class="item">Eau - 5dh <button type="button" onclick="addItem('Eau',5)">+</button></div>
+            <div class="item">Limonade - 12dh <button type="button" onclick="addItem('Limonade',12)">+</button></div>
+            <div class="item">Thé - 8dh <button type="button" onclick="addItem('Thé',8)">+</button></div>
+        </div>
+        <!-- ftor bldi -->
+        <div class="category-card">
+            <h2> 🍳 Ftour bldi</h2>
+            <div class="item">Omlet - 10dh <button type="button" onclick="addItem('Omlet',10)">+</button></div>
+            <div class="item">amlou - 4dh <button type="button" onclick="addItem('amlou',10)">+</button></div>
+            <div class="item">olive oil  - 4dh <button type="button" onclick="addItem('olive oil ',15)">+</button></div>
+            <div class="item">confiture - 3dh <button type="button" onclick="addItem('confiture',5)">+</button></div>
+            <div class="item">beurre - 3dh <button type="button" onclick="addItem('beurre  ',12)">+</button></div>
+            <div class="item">msemmen - 5dh <button type="button" onclick="addItem('msemmen',3)">+</button></div>
+            <div class="item">hercha - 3dh <button type="button" onclick="addItem('hercha',3)">+</button></div>
+            <div class="item">Thé - 8dh <button type="button" onclick="addItem('Thé',8)">+</button></div>
+        </div>
+
+    <!-- TICKET -->
+    <div class="ticket">
+        <h2>🧾 Ticket</h2>
+        <ul id="ticketList"></ul>
+        <h3 id="ticketTotal">Total: 0 dh</h3>
+        <button type="button" onclick="resetTicket()">Reset</button>
+        <button type="button" onclick="printTicket()">🖨️ Imprimer</button>
+    </div>
+    
+</div>
+
+<script>
+    let total = 0;
+
+    function addItem(name, price) {
+        const li = document.createElement("li");
+        li.textContent = `${name} - ${price} dh`;
+        document.getElementById("ticketList").appendChild(li);
+
+        total += price;
+        document.getElementById("ticketTotal").textContent = `Total: ${total} dh`;
+    }
+
+    function resetTicket() {
+        document.getElementById("ticketList").innerHTML = "";
+        total = 0;
+        document.getElementById("ticketTotal").textContent = "Total: 0 dh";
+    }
+    function printTicket() {
+    const ticket = document.querySelector(".ticket");
+    const ticketContent = ticket.innerHTML;
+
+    const printWindow = window.open('', '', 'height=600,width=400');
+    printWindow.document.write('<html><head><title>Ticket</title>');
+    printWindow.document.write('<style>');
+    printWindow.document.write(`
+        body{ font-family: Arial, sans-serif; padding:20px; }
+        h2{text-align:center;}
+        ul{ list-style:none; padding-left:0; }
+        li{ margin:5px 0; }
+        h3{ text-align:right; }
+        button{ display:none; } /* hide buttons in print */
+    `);
+    printWindow.document.write('</style></head><body>');
+    printWindow.document.write(ticketContent);
+    printWindow.document.write('</body></html>');
+    printWindow.document.close();
+    printWindow.print();
+}
+</script>
+<div id="qrcode" style="text-align:center; margin-bottom:20px;"></div>
+<p style="text-align:center;">📱 Scannez pour voir le menu</p>
+</body>
+</html>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+new QRCode(document.getElementById("qrcode"), {
+    text: "https://tonsite.com/menu.html", // ⚠️ بدلها بالرابط ديالك الحقيقي
+    width: 200,
+    height: 200
+});
+</script>
